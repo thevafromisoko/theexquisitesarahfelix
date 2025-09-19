@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Basic meta -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sarah Felix — Unisex Model & Collaborator | Portfolio</title>
+  <meta name="description" content="Portfolio of Sarah Felix— unisex model available for editorial, commercial, and collaborations. Based in Lagos. Booking & EPK available." />
+  <meta name="author" content="Paschal / Plae Creative Studio" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sarah Felix — Unisex Model & Collaborator" />
+  <meta property="og:description" content="Portfolio of Sarah Felix— unisex model available for editorial, commercial, and collaborations. Based in Lagos. Booking & EPK available." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:image" content="images/og-hero.jpg" />
+  <meta property="og:url" content="https://yourdomain.com" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sarah Felix— Unisex Model & Collaborator" />
+  <meta name="twitter:description" content="Portfolio of Sarah Felix — unisex model available for editorial, commercial, and collaborations. Based in Lagos. Booking & EPK available." />
+  <meta name="twitter:image" content="images/og-hero.jpg" />
+
+  <!-- Favicons (place your favicons in the images folder or update paths) -->
+  <link rel="icon" href="images/favicon.ico" />
+
+  <!-- Person schema (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sarah Felix",
+    "url": "https://yourdomain.com",
+    "jobTitle": "Model",
+    "sameAs": [
+      "https://www.instagram.com/instagram",
+      "https://www.tiktok.com/@tiktok"
+    ],
+    "image": "https://yourdomain.com/images/hero-1200.jpg"
+  }
+  </script>
+
+  <!-- Styles: simple, modern, responsive -->
+  <style>
+    :root{
+      --accent:#1D2078; /* RCCG dark blue example; change to her brand color */
+      --muted:#6b7280;
+      --max-width:1200px;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#0f172a; line-height:1.5; background:#fff}
+    a{color:var(--accent); text-decoration:none}
+    .container{max-width:var(--max-width); margin:0 auto; padding:28px}
+    header{display:flex; align-items:center; justify-content:space-between; gap:20px; padding:12px 0}
+    .brand{display:flex; gap:10px; align-items:center}
+    .brand img{width:46px; height:46px; border-radius:8px; object-fit:cover}
+    nav{display:flex; gap:14px; align-items:center}
+    nav a{font-weight:600; color:#111827}
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:28px; align-items:center; margin:28px 0}
+    @media (max-width:900px){ .hero{grid-template-columns:1fr; text-align:center} nav{display:none} .hero img{margin:0 auto} }
+    .hero h1{font-size:clamp(28px,6vw,44px); margin:0 0 8px}
+    .sub{color:var(--muted); margin-bottom:18px}
+    .cta{display:flex; gap:12px; align-items:center; margin-top:12px}
+    .btn{background:var(--accent); color:white; padding:10px 16px; border-radius:10px; font-weight:700; border:0; cursor:pointer}
+    .btn.ghost{background:transparent; color:var(--accent); border:2px solid var(--accent)}
+    .stats{display:flex; gap:12px; margin-top:18px}
+    .stat{background:#f8fafc; padding:8px 12px; border-radius:10px; font-weight:600}
+    .hero img{width:100%; height:auto; border-radius:14px; box-shadow:0 8px 30px rgba(13,20,40,0.08)}
+    section{padding:36px 0; border-top:1px solid #f1f5f9}
+    .about-grid{display:grid; grid-template-columns:1fr 340px; gap:24px; align-items:start}
+    @media (max-width:900px){ .about-grid{grid-template-columns:1fr} .about-right{order: -1} }
+    .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+    @media (max-width:900px){ .gallery{grid-template-columns:repeat(2,1fr)} }
+    .gallery img{width:100%; height:100%; object-fit:cover; border-radius:10px}
+    .polaroids{display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
+    @media (max-width:900px){ .polaroids{grid-template-columns:repeat(2,1fr)} }
+    .card{background:white; border-radius:12px; padding:14px; box-shadow:0 6px 20px rgba(10,20,50,0.04)}
+    .collab-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    @media (max-width:700px){ .collab-grid{grid-template-columns:1fr} }
+    form{display:grid; gap:8px}
+    input, textarea, select{padding:10px; border-radius:8px; border:1px solid #e6eef2; font-size:15px; outline:none}
+    input:focus, textarea:focus{border-color:var(--accent); box-shadow:0 4px 18px rgba(29,32,120,0.06)}
+    .small{font-size:13px; color:var(--muted)}
+    footer{padding:24px 0; text-align:center; color:var(--muted)}
+    .tag{font-size:12px; background:#eef2ff; color:var(--accent); padding:6px 10px; border-radius:999px; font-weight:700}
+    .epk{display:inline-flex; gap:10px; align-items:center}
+    /* light fade-in for images */
+    img[data-lazy] { opacity:0; transform:translateY(8px); transition:opacity .45s ease, transform .45s ease }
+    img[data-lazy].loaded { opacity:1; transform:none }
+  </style>
+
+  <!-- Small JS to lazy-load images & add 'loaded' class -->
+  <script>
+    document.addEventListener('DOMContentLoaded',()=> {
+      const imgs = document.querySelectorAll('img[data-lazy]');
+      const io = new IntersectionObserver((entries, obs) => {
+        entries.forEach(e=>{
+          if(e.isIntersecting){
+            const img = e.target;
+            img.src = img.dataset.src;
+            if(img.dataset.srcset) img.srcset = img.dataset.srcset;
+            img.onload = ()=> img.classList.add('loaded');
+            obs.unobserve(img);
+          }
+        });
+      }, {rootMargin:'200px'});
+      imgs.forEach(i=>io.observe(i));
+    });
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" aria-label="Brand">
+        <img src="images/brand-thumb.jpg" alt="Plae Creative Studio / Chi Doe" />
+        <div>
+          <strong>Sarah Felix</strong><div class="small">Unisex Model • Lagos</div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#digitals">Digitals</a>
+        <a href="#collabs">Collaborations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero" role="main" aria-labelledby="hero-heading">
+      <div>
+        <div class="tag">Unisex • Editorial • Commercial</div>
+        <h1 id="hero-heading">Sarah Felix— Unisex Model & Creative Collaborator</h1>
+        <p class="sub">Editorial, runway, lookbooks & collaborations. Based in Lagos. Available for shoots, brand partnerships, and product campaigns.</p>
+
+        <div class="cta">
+          <a class="btn" href="#contact">Book / Enquire</a>
+          <a class="btn ghost" href="epk.pdf" download>Download EPK</a>
+        </div>
+
+        <div class="stats" aria-hidden="true">
+          <div class="stat">Height: 180 cm</div>
+          <div class="stat">Chest: 86 cm</div>
+          <div class="stat">Shoe: 41 EU</div>
+        </div>
+
+        <p class="small" style="margin-top:12px">Available for editorial, commercial & collaborative product work. Representation / bookings via email: <a href="mailto:bookthesarahfelix@studioplae.com">bookthesarahfelix@studioplae.com</a></p>
+      </div>
+
+      <div>
+        <!-- Hero image: we load WebP via srcset and lazy load fallback -->
+        <picture>
+          <source type="image/webp" data-srcset="images/hero-1200.webp" />
+          <img data-lazy="true" data-src="images/hero-1200.jpg" alt="Chi Doe — hero editorial image" width="820" height="1030" />
+        </picture>
+      </div>
+    </main>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="about-grid">
+        <div>
+          <h2 id="about-heading">About</h2>
+          <p><strong>Short bio:</strong> Sarah Felix is a Lagos-based unisex model whose work bridges editorial and commercial fashion. Versatile in gender-fluid styling, Chi brings runway experience, a compelling camera presence, and a collaborative spirit to every shoot.</p>
+          <p><strong>Long bio:</strong> Satah began modeling in 2017, working across lookbooks and small brand campaigns, and has since developed a signature approach that blends androgynous tailoring with contemporary streetwear. Chi has experience in runway direction, editorial posing and product-focused shoots (particularly footwear). Open to collaborations, lookbooks, campaign work, and brand partnerships.</p>
+
+          <h3 style="margin-top:14px">Measurements & stats</h3>
+          <ul>
+            <li>Height: 180 cm</li>
+            <li>Bust/Chest: 86 cm</li>
+            <li>Waist: 68 cm</li>
+            <li>Hips: 92 cm</li>
+            <li>Shoe: EU 41</li>
+            <li>Hair: Dark brown | Eyes: Brown</li>
+          </ul>
+        </div>
+
+        <aside class="about-right card" style="padding:18px;">
+          <h4>Quick facts</h4>
+          <p class="small">Available for travel & remote bookings. All shoots require a signed model release. EPK available for download.</p>
+          <p><strong>Languages:</strong> English, [Other]</p>
+          <p style="margin-top:10px"><a href="#contact" class="btn" style="display:inline-block">Request Booking</a></p>
+          <p class="small" style="margin-top:12px">Press / Testimonials: add here as you get them.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- GALLERY / LOOKBOOK -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery / Lookbook</h2>
+      <p class="small">Click images to view high-res. This gallery is organized by mood — editorial, streetwear, luxe.</p>
+
+      <div class="gallery" role="list">
+        <!-- grid images: use data-src for lazy-loading; replace with your images -->
+        <img data-lazy="true" data-src="images/gallery-01.jpg" alt="Lookbook — tailored coat and sneakers" loading="lazy" />
+        <img data-lazy="true" data-src="images/gallery-02.jpg" alt="Lookbook — editorial pose, close-up" loading="lazy" />
+        <img data-lazy="true" data-src="images/gallery-03.jpg" alt="Lookbook — streetwear look" loading="lazy" />
+        <img data-lazy="true" data-src="images/gallery-04.jpg" alt="Lookbook — androgynous styling" loading="lazy" />
+        <img data-lazy="true" data-src="images/gallery-05.jpg" alt="Lookbook — editorial full length" loading="lazy" />
+        <img data-lazy="true" data-src="images/gallery-06.jpg" alt="Lookbook — product detail (shoes)" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- DIGITUALS / POLAROIDS -->
+    <section id="digitals" aria-labelledby="digitals-heading">
+      <h2 id="digitals-heading">Digitals / Polaroids</h2>
+      <p class="small">Agency-style digitals: neutral background, clean light, minimal retouch. Keep these up-to-date for casting calls.</p>
+
+      <div class="polaroids">
+        <img data-lazy="true" data-src="images/digi-01.jpg" alt="Polaroid — front" loading="lazy" />
+        <img data-lazy="true" data-src="images/digi-02.jpg" alt="Polaroid — 3/4" loading="lazy" />
+        <img data-lazy="true" data-src="images/digi-03.jpg" alt="Polaroid — side profile" loading="lazy" />
+        <img data-lazy="true" data-src="images/digi-04.jpg" alt="Polaroid — full length" loading="lazy" />
+      </div>
+
+      <p style="margin-top:12px" class="small">Pro tip: keep 4 agency-digitals and rotate seasonal images. File names should be descriptive, e.g., <code>doe-chi_front_01.jpg</code></p>
+    </section>
+
+    <!-- COLLABORATIONS -->
+    <section id="collabs" aria-labelledby="collabs-heading">
+      <h2 id="collabs-heading">Collaborations & Projects</h2>
+      <p class="small">Featured collaborations and product campaigns. Use this section to highlight a footwear/model pairings and case studies.</p>
+
+      <div class="collab-grid">
+        <div class="card">
+          <h3>Project: Plae Creative Studio — Shoe Edit</h3>
+          <p class="small">Styled shoot featuring Sarah Felix wearing custom-crafted footwear. Objective: product catalogue + social content.</p>
+          <p><strong>Role:</strong> Model & product hero</p>
+          <figure style="margin:10px 0 0;"><img data-lazy="true" data-src="images/collab-shoe.jpg" alt="Closeup shoes collaboration" loading="lazy" style="width:100%; border-radius:10px" /></figure>
+        </div>
+
+        <div class="card">
+          <h3>Project: Capsule Lookbook</h3>
+          <p class="small">Editorial carousel produced with local photographer — editorial styling and mood-driven color grading.</p>
+          <p><strong>Deliverables:</strong> 8 images, 2 short reels, BTS content.</p>
+        </div>
+      </div>
+
+      <p class="small" style="margin-top:12px">Want your product featured here? Include product, concept, budget and dates in the booking form below.</p>
+    </section>
+
+    <!-- CONTACT / BOOKING -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact & Booking</h2>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Booking form</h3>
+          <!-- Formspree example: replace action with your Formspree endpoint or serverless function -->
+          <form action="https://formspree.io/f/yourformid" method="POST" aria-label="Booking form">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name or brand" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@company.com" />
+
+            <label for="project">Project brief</label>
+            <textarea id="project" name="project" rows="4" placeholder="Short description of the project / campaign"></textarea>
+
+            <label for="dates">Proposed dates</label>
+            <input id="dates" name="dates" placeholder="e.g., 2025-10-02 to 2025-10-04" />
+
+            <label for="budget">Budget (optional)</label>
+            <select id="budget" name="budget">
+              <option value="">Prefer not to say</option>
+              <option value="under-200">Under $200</option>
+              <option value="200-500">$200–$500</option>
+              <option value="500-2000">$500–$2,000</option>
+              <option value="2000+">$2,000+</option>
+            </select>
+
+            <!-- Honeypot for spam -->
+            <input type="text" name="_gotcha" style="display:none" />
+
+            <!-- Keep a plain email link for agencies & direct contacts -->
+            <p class="small">Or email: <a href="mailto:bookings@plaestudio.com">bookings@plaestudio.com</a></p>
+
+            <button type="submit" class="btn">Send enquiry</button>
+          </form>
+        </div>
+
+        <aside class="card" style="padding:18px;">
+          <h3>Quick booking checklist</h3>
+          <ul class="small">
+            <li>Project brief with moodboard/link to references</li>
+            <li>Dates & locations</li>
+            <li>Budget or rate card</li>
+            <li>Who covers travel/wardrobe/hair & makeup</li>
+            <li>Request for usages (social, print, commercial)</li>
+          </ul>
+
+          <h4 style="margin-top:10px">Model release</h4>
+          <p class="small">All bookings require a signed model release. Example release available after booking confirmation.</p>
+
+          <p style="margin-top:12px"><a href="epk.pdf" class="epk"><strong>Download EPK</strong></a></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p class="small">© <span id="year"></span> Sarah Felix• Built by Plae Creative Studio</p>
+      <p class="small">Privacy: Contact form data is used only for booking enquiries.</p>
+    </footer>
+  </div>
+
+  <script>
+    // small footers & dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Optional: Add structured data for FAQs or additional JSON-LD here -->
+</body>
+</html>
